@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number guessing game</title>
+    <link rel="icon" href="/images/emojione-v1--input-numbers.svg">
+    <style>
+        body{
+            margin: 0;
+            text-align: center;
+            font-size:medium;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: black;
+            /*background-image:url("background_numbers.png");
+            background-position:center;
+            background-size:cover;
+            background-repeat: no-repeat;
+            min-height: 100vh;*/
+        }
+        #heading{
+            text-decoration: solid;
+            font-size: 50px;
+        }
+        #subheading{
+            text-decoration: solid;
+            font-size: 30px;
+        }
+        .select{
+            font-size: 30px;
+            border-radius: 10px;
+            border-color:white;
+            border-width: 5px;
+            text-align: center;
+            border-style:double;              
+            padding: 20px; 
+            color:black; 
+            background-color: #68d1daf1;
+            border:none;                                
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1); 
+            margin: 30px auto;
+            width:275px; 
+        }
+        #one{
+            font-size: 25px;
+            text-decoration: none;
+            font-family: monospace;
+        }
+        #five{
+            font-size: 25px;
+            text-decoration: none;
+            font-family: monospace;
+        }
+        #ten{
+            font-size: 25px;
+            text-decoration: none;
+            font-family: monospace;
+            
+        }
+        input[type="radio"] {
+            width: 20px;   
+            height: 20px;  
+            accent-color: #007bff; 
+            cursor: pointer;
+            opacity: 3;
+            color: black;
+        }
+        #subtn{
+            width: 150px;
+            font-size: 30px;
+            padding: 2px;
+            border-radius: 5px;
+            text-align: center;
+            border-width:3px;
+            border-color: black;
+            border:none;
+            font-weight: bold;
+            background-color: rgb(66, 173, 230);
+            color: white;
+            height:50px;
+            box-shadow: inset;
+        }
+        #result{
+            font-size: 25px;
+            font-weight: 200;
+        }
+        .header {
+            color:black;
+            background-color: #0cbce9;
+            display:flex;
+            justify-content: space-between;
+            padding: 8px;
+        }
+        .left{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+        }
+        .right{
+            padding: 10px;
+        }
+        .tagline{
+            font-style: italic;
+            font-size: 18px;
+            margin-right: 50px;
+        }
+        nav a{
+            text-decoration: none;
+            text-align: right;
+            margin-left: 35px;
+            font-size: 25px;
+            color:black
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="left">Math with Fun
+            <div class="tagline">"Play for fun"</div>
+        </div>
+        <div class="right">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+            <a href="about.html">About us</a>
+        </nav>
+        </div>
+    </header>
+    <div class="b1">
+    <h1 id="heading">Welcome to Number Guessing Game</h1>
+    <h2 id="subheading">Select one to start the game from below</h2>
+    <div class="select">
+        
+        <input type="radio" id="option1" name="sel">
+        <label for="option1" id="one">0-100</label>
+        <br>
+        <br>
+        <input type="radio" id="option2" name="sel">
+        <label for="option2" id="five">0-500</label>
+        <br>
+        <br>
+        <input type="radio" id="option3" name="sel">
+        <label for="option3" id="ten">0-1000</label>
+        <br>
+    </div>
+    <button type="button" id="subtn" onclick="convert()">Submit</button><br><br>
+    <p id="result"></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

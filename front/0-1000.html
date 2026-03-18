@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0-1000 Guessing</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            margin: 0;
+            text-align: center;
+            font-size:medium;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: black;
+        }
+        #heading{
+            text-decoration: solid;
+            font-size: 50px;
+        }
+        #subtn{
+            width: 150px;
+            font-size: 30px;
+            padding: 2px;
+            border-radius: 10px;
+            background-color: rgb(66, 173, 230);
+            text-align: center;
+            border-width:3px;
+            border-color: black;
+            font-weight: bold;
+            color:white;
+            height:50px;
+            box-shadow: inset;
+        }
+        #num1{
+            font-size: 30px;
+        }
+        input[type="text"]{
+            width:70px;
+            border-radius: 10px;
+            border-width: 3px;
+            border-color:black;
+            height:25px;
+            font-size: 18px;
+        }
+        .header {
+            padding: 8px;
+            color:black;
+            display:flex;
+            justify-content: space-between;
+            background-color: #0cbce9;
+        }
+        .left{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 30px;
+        }
+        .right{
+            padding:10px;
+            padding-bottom: 3px;
+        }
+        .tagline{
+            font-style: italic;
+            font-size: 18px;
+            margin-right: 50px;
+        }
+        nav a{
+            text-decoration: none;
+            text-align: right;
+            margin-left: 35px;
+            font-size: 25px;
+            color:black
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="left">Math with Fun
+            <div class="tagline">"Play for fun"</div>
+        </div>
+        <div class="right">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+            <a href="about.html">About us</a>
+        </nav>
+        </div>
+    </header>
+    <br>
+    <br>
+    <h1 id="heading">0-1000 Number Guessing Game</h1>
+    <br>
+    <br>
+    <label for="num3" id="num1">Enter a number: </label>
+    <input type="text" id="num3">
+    <br>
+    <br>
+    <br>
+    <button type="button" id="subtn" onclick="calculate()">Submit</button><br><br>
+    <p id="result3"></p>
+    <script src="./0-100.js"></script>
+</body>
+</html>
