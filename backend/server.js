@@ -8,10 +8,11 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 const db = mysql.createConnection({
-    host:"localhost",
+    host:"mysql.railway.internal",
     user:"root",
-    password:"gmvr8528",
-    database:"numbergues"
+    password:"opHlWNqjEaVHlMPLUVUZWVRcoizEtQAA",
+    database:"railway",
+    port:"3306"
 });
 
 db.connect((err)=>{
